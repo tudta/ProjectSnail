@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ed8f1ec9bb7ed0409b9a2a671e62a11, type: 3}
+  m_Name: PowerStrike
+  m_EditorClassIdentifier: Assembly-CSharp::AbilityDefinition
+  abilityName: Power Strike
+  description: Deals a powerful attack against the current enemy.
+  icon: {fileID: -2460374364616040871, guid: 86cdd7bce5fc201428b01357b39527cd, type: 3}
+  damageMultiplier: 2
+  cooldown: 5
+  intelligenceScaling: 0.5

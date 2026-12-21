@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07bf981540b89b54db9f0e0c32384660, type: 3}
+  m_Name: CombatMastery
+  m_EditorClassIdentifier: Assembly-CSharp::SkillDefinition
+  skillName: Combat Mastery
+  description: Increases Dexterity by 2.
+  skillPointCost: 2
+  prerequisite: {fileID: 11400000, guid: 9d81db985f1d1614ab01df9ed61d3257, type: 2}
+  bonusType: 2
+  bonusAmount: 2
